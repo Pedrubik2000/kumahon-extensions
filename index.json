@@ -53,20 +53,20 @@
         "name": "Klmanga",
         "packageName": "eu.kanade.tachiyomi.extension.ja.klmanga",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.klmanga-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-ja.klmanga-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/klmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.klmanga-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-ja.klmanga-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "8259697963479062674",
             "name": "Klmanga",
             "language": "ja",
-            "homeUrl": "https://klmanga.show"
+            "homeUrl": "https://klmanga.bond"
           }
         ]
       },
@@ -74,13 +74,13 @@
         "name": "RawLazy",
         "packageName": "eu.kanade.tachiyomi.extension.ja.rawlazy",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.rawlazy-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.rawlazy-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawlazy/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.rawlazy-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-2/tachiyomi-ja.rawlazy-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -95,20 +95,20 @@
         "name": "Rawfree",
         "packageName": "eu.kanade.tachiyomi.extension.ja.rawfree",
         "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.rawfree-v1.6.0.apk",
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-ja.rawfree-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/ja/rawfree/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-2/tachiyomi-ja.rawfree-v1.6.0.jar"
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/9b6656f-1/tachiyomi-ja.rawfree-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "4472902231671437294",
             "name": "Rawfree",
             "language": "ja",
-            "homeUrl": "https://rawfree.news"
+            "homeUrl": "https://rawfree.mobi"
           }
         ]
       },
